@@ -1,0 +1,6 @@
+{
+  "name": "QR Gen",
+  "description": "A minimalist, responsive QR code generator for URLs and text.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
